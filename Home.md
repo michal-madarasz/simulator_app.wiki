@@ -1,11 +1,11 @@
 # Apka symulatora
 
 ## Zasady pobierania na Android Studio
-Za pierwszym razem najlepiej skorzystać z VCS -> Checkout from Version Control
+Za pierwszym razem najlepiej skorzystać z VCS -> Checkout from Version Control  
 Wpisać repozytorium: https://github.com/Michal-Madarasz/simulator_app.git
 
 ## Utworzenie własnego brancha na start
-VCS -> Git -> Branches -> +New Branches
+VCS -> Git -> Branches -> +New Branches  
 Branch nazwać według nazwy imie-master
 
 ## Pchanie zmian na zdalne repozytorium
